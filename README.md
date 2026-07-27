@@ -7,7 +7,15 @@ Even though everyone and their mom knows Morrowind as the "most racist TES game"
 Behold! The Excel spreadsheet!
 
 <div align="center">
-<img src="preview.png" alt="Preview">
+
+<img src="preview_mw.png" alt="Preview">
+
+_Morrowind + Tamriel Rebuilt map by Cybvep_
+
+<img src="preview_sw.png" alt="Preview">
+
+_Skywind map by Von Djangos (open it in the full view)_
+
 </div>
 
 These are modifiers, so they're meant to work alongside other game systems (like Personality, faction affiliation, Persuasion, etc.), not to replace them. That's why they're kept within reasonable ranges, with -15 as the maximum penalty.
@@ -32,24 +40,29 @@ Vanilla has a GMST-based bonus for same race, but this mod sets it to 0 so it do
 - Imperials are pretty chill, though there's a -5 penalty for Dunmer because of all the trouble they caused and the very slow assimilation process.
 - Imga are chill. They have a decent relationship with the Bosmer. However, that doesn't mean the other races - especially the non-Bosmer elves - like or accept them.
 
+Reasoning for **Starwind** choices can be found in the `excel/table.xlsx` file on the [project's GitHub](https://github.com/OpenMW-Mod-Collection/StrangerInAHostileLand).
+
 ## Compatibility
 
 Compatible with anything - be it disposition rebalances, new races or whatever.
 
 Safe to install, update or remove mid-playthrough. Though removing it mid-playthrough won't roll back any previous changes.
 
-Supports certain Tamriel Data races out of the box.
+Supports certain [Tamriel Data](https://www.nexusmods.com/morrowind/mods/44537) races out of the box.  
+Supports certain [Starwind](https://www.nexusmods.com/morrowind/mods/48909) and [Starwind Enhanced](https://www.nexusmods.com/morrowind/mods/50484) races, but requires a patch.
 
 ## Recommended Mods
 
 - [Real Desposition](https://www.nexusmods.com/morrowind/mods/51427)
-- [Better Balanced Taunt and Persuasion](https://www.nexusmods.com/morrowind/mods/58903) and/or [Gabber - Speechcraft Overhaul](https://www.nexusmods.com/morrowind/mods/58340)
+- [Better Balanced Taunt and Persuasion](https://www.nexusmods.com/morrowind/mods/58903)
 - [MOAR Service Refusal](https://www.nexusmods.com/morrowind/mods/59048)
+- [Gabber - Speechcraft Overhaul](https://www.nexusmods.com/morrowind/mods/58340)
 - [Same Hat](https://www.nexusmods.com/morrowind/mods/58132)
 
 ## Credits
 
-**Cybvep** - Making the racial attitudes table  
+**Cybvep** - Making the racial attitudes table (Morrowind + TR)  
+**Von Djangos** - Making the racial attitudes table (Starwind)  
 **Sosnoviy Bor** - Scripting  
 **Angelikatosh** - Initial idea ([video](https://youtu.be/pRszIgpbQwE))  
 **TES IV: Oblivion** - Inspiration

@@ -2,6 +2,7 @@ import csv
 import sys
 
 RACE_ID_MAP = {
+    # Morrowind + TR
     "Argonian": "argonian",
     "Breton": "breton",
     "Riverfolk": "t_hr_riverfolk",
@@ -30,6 +31,39 @@ RACE_ID_MAP = {
     "Wood Elf": "wood elf",
     "Imga": "t_val_imga",
     "Sea Elf": "t_pya_seaelf",
+    # Starwind
+    "Arkanian": "arkanian",
+    "Bith": "bith",
+    "Cathar": "khajiit",
+    "Chagrian": "chagrian",
+    "Chiss": "chiss",
+    "Coruscanti": "imperial",
+    "Droid": "droid",
+    "Duros": "dark elf",
+    "Ewok": "ewok",
+    "Gammorean": "goomorena",
+    "Gran": "gran",
+    "Gungan": "argonian",
+    "Ithorian": "ithorian",
+    "Jawa": "jewa",
+    "Kadas'sa'Nikto": "nikto",
+    "Kel Dor": "keldor",
+    "Lothalite": "redguard",
+    "Mandalorian": "nord",
+    "Miraluka": "miraluka",
+    "Mon Calamari": "moncalamari",
+    "Nautolan": "nautolan",
+    "Rodian": "orc",
+    "Sand Person": "sand person",
+    "Selkath": "selkath",
+    "Sith Pureblood": "sith",
+    "Tarisian": "breton",
+    "Togruta": "togruta",
+    "Twi'lek (Blue)": "twi'lekblue",
+    "Twi'lek (Yellow)": "high elf",
+    "Wookie": "wookie",
+    "Zabrak": "zabrak",
+    "Trandoshan": "swe_trandoshan",
 }
 
 

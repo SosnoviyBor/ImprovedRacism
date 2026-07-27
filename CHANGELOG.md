@@ -1,5 +1,9 @@
 # Stranger in a Hostile Land (OpenMW)
 
+## 1.1
+
+- Added a patch for Starwind (thx Von Djangos)
+
 ## 1.0.1
 
 - Fixed the GMST change not being applied

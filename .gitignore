@@ -3,3 +3,6 @@
 *.jpeg
 *.psd
 *.zip
+.~*
+excel/*.lua
+excel/scripts
