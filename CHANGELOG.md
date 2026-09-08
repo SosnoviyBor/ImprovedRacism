@@ -1,5 +1,12 @@
 # Stranger in a Hostile Land (OpenMW)
 
+## 1.2
+
+- Fixed mod not stalling until the chargen is finished. Before this fix the mod assumed you were a dunmer until a first reload
+- Added settings
+- Added support for Naga from Posion Song (due to the lack of info on them, for the time being they are treated the same as argonians)
+- Added support for Tojay from Poison Song (treated as any other furstock)
+
 ## 1.1
 
 - Added a patch for Starwind (thx Von Djangos)

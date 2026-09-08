@@ -3,7 +3,10 @@ import sys
 
 RACE_ID_MAP = {
     # Morrowind + TR
-    "Argonian": "argonian",
+    "Argonian": [
+        "argonian",
+        "t_bkm_naga"
+    ],
     "Breton": "breton",
     "Riverfolk": "t_hr_riverfolk",
     "Dark Elf": "dark elf",
@@ -19,6 +22,7 @@ RACE_ID_MAP = {
         "t_els_ohmes",
         "t_els_ohmes-raht",
         "t_els_suthay",
+        "t_els_tojay",
     ],
     "Nord": "nord",
     "Reachmen": "t_sky_reachman",

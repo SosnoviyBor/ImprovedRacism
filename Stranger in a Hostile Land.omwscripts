@@ -1,2 +1,6 @@
+MENU: scripts/StrangerInAHostileLand/settingsMenu.lua
+GLOBAL: scripts/StrangerInAHostileLand/settingsGlobal.lua
+
+PLAYER: scripts/StrangerInAHostileLand/player.lua
 GLOBAL: scripts/StrangerInAHostileLand/global.lua
 LOAD: scripts/StrangerInAHostileLand/load.lua

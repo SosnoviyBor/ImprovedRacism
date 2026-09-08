@@ -53,7 +53,7 @@ Supports certain [Starwind](https://www.nexusmods.com/morrowind/mods/48909) and 
 
 ## Recommended Mods
 
-- [Real Desposition](https://www.nexusmods.com/morrowind/mods/51427)
+- [Real Desposition](https://www.nexusmods.com/morrowind/mods/51427) - Light Preset
 - [Better Balanced Taunt and Persuasion](https://www.nexusmods.com/morrowind/mods/58903)
 - [MOAR Service Refusal](https://www.nexusmods.com/morrowind/mods/59048)
 - [Gabber - Speechcraft Overhaul](https://www.nexusmods.com/morrowind/mods/58340)
